@@ -60,6 +60,8 @@ UFW_FILE = "/usr/sbin/ufw"
 ETHTOOL_FILE = "/sbin/ethtool"
 
 MODE_FILE = "/etc/wlanpi-state"
+# wlanpi-config-at-startup creates this when it has scheduled a reboot.
+REBOOT_PENDING_FILE = "/run/wlanpi-reboot-pending"
 HOTSPOT_SWITCHER_FILE = "/opt/wlanpi-hotspot/hotspot_switcher"
 
 REG_DOMAIN_FILE = "/usr/bin/wlanpi-reg-domain"

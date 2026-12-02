@@ -51,6 +51,7 @@ from .modules.constants import (
     PAGE_HEIGHT,
     PAGE_SLEEP,
     PAGE_WIDTH,
+    REBOOT_PENDING_FILE,
     WLANPI_IMAGE_FILE,
 )
 from .modules.env_utils import EnvUtils
@@ -334,6 +335,13 @@ optional options:
             syslog.LOG_WARNING,
         )
     sd_notify_ready()
+
+    if os.path.exists(REBOOT_PENDING_FILE):
+        log_to_syslog("Startup reboot pending; showing the reboot pending screen")
+        oled.drawImage(
+            Image.open(IMAGE_DIR + "/reboot-pending.png").convert(DISPLAY_MODE)
+        )
+        threading.Event().wait()
 
     env_utils = EnvUtils()
     g_vars["current_mode"] = env_utils.get_mode(MODE_FILE)
