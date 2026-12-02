@@ -17,11 +17,7 @@ class Battery:
             pass
 
     def battery_present(self):
-        present = self.info["POWER_SUPPLY_PRESENT"]
-        if present == "1":
-            return True
-        else:
-            return False
+        return self.info.get("POWER_SUPPLY_PRESENT") == "1"
 
     def battery_status(self):
         if self.battery_present():

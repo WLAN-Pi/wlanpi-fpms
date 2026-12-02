@@ -15,6 +15,13 @@ def test_battery_absent_reports_zero():
     assert battery.battery_cycle_count() == 0
 
 
+def test_gauge_without_chip_reports_no_battery():
+    # bq27xxx bound with no chip answering (M4 with the Pro overlay) has an empty uevent.
+    battery = make_battery({})
+    assert battery.battery_present() is False
+    assert battery.battery_charge() == 0
+
+
 def test_battery_charge_clamps_to_voltage_range():
     full = make_battery(
         {"POWER_SUPPLY_PRESENT": "1", "POWER_SUPPLY_VOLTAGE_NOW": "4100000"}

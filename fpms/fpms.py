@@ -39,6 +39,7 @@ from .modules.apps.profiler import Profiler
 from .modules.apps.scanner import Scanner
 from .modules.battery import Battery
 from .modules.bluetooth import Bluetooth
+from .modules.button_pins import ButtonPinsBusy, request_button_lines
 from .modules.cloud_tests import CloudUtils
 from .modules.constants import (
     BUTTONS_PINS,
@@ -51,6 +52,7 @@ from .modules.constants import (
     PAGE_HEIGHT,
     PAGE_SLEEP,
     PAGE_WIDTH,
+    PLATFORM,
     REBOOT_PENDING_FILE,
     WLANPI_IMAGE_FILE,
 )
@@ -299,15 +301,12 @@ optional options:
             edge_detection=Edge.FALLING,
             debounce_period=timedelta(microseconds=10),
         )
-        lines = dict.fromkeys(BUTTONS_PINS.values(), line_setting)
         try:
-            button_request = gpiod.request_lines(GPIO_CHIP, lines)
-        except OSError:
-            print(
-                "fpms: another fpms instance is using the display/buttons. "
-                "Stop it first (e.g. 'sudo systemctl stop wlanpi-fpms').",
-                file=sys.stderr,
+            button_request = request_button_lines(
+                GPIO_CHIP, BUTTONS_PINS, line_setting, PLATFORM, log_to_syslog
             )
+        except ButtonPinsBusy as exc:
+            print(f"fpms: {exc}", file=sys.stderr)
             sys.exit(1)
 
     g_vars["display_orientation"] = read_value(
