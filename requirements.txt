@@ -18,7 +18,7 @@ luma-core==2.4.1
     # via
     #   luma-lcd
     #   luma-oled
-luma-lcd==2.11.0
+luma-lcd==2.13.0
     # via -r requirements.in
 luma-oled==3.13.0
     # via -r requirements.in
