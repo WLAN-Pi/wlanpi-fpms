@@ -20,7 +20,7 @@ luma-core==2.4.1
     #   luma-oled
 luma-lcd==2.11.0
     # via -r requirements.in
-luma-oled==3.13.0
+luma-oled==3.16.0
     # via -r requirements.in
 pillow==11.3.0
     # via
