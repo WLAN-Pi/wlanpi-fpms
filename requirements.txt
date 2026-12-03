@@ -28,13 +28,11 @@ pillow==11.3.0
     #   luma-core
 pyftdi==0.55.0
     # via luma-core
-pypng==0.20220715.0
-    # via qrcode
 pyserial==3.5
     # via pyftdi
 pyusb==1.2.1
     # via pyftdi
-qrcode==7.4.2
+qrcode==8.2
     # via -r requirements.in
 rpi-gpio==0.7.1
     # via
@@ -48,8 +46,6 @@ spidev==3.6
     #   luma-core
 textfsm==2.1.1
     # via -r requirements.in
-typing-extensions==4.8.0
-    # via qrcode
 tzupdate==2.1.0
     # via -r requirements.in
 
