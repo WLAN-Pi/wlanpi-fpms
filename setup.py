@@ -61,5 +61,10 @@ setup(
     ],
     keywords="FPMS",
     include_package_data=True,
-    entry_points={"console_scripts": ["fpms=fpms.__main__:main"]},
+    entry_points={
+        "console_scripts": [
+            "fpms=fpms.__main__:main",
+            "fpms-failure-screen=fpms.failure_screen:main",
+        ]
+    },
 )
