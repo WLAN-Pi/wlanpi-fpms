@@ -1,1 +1,2 @@
 opt/wlanpi-fpms/bin/fpms usr/sbin/fpms
+opt/wlanpi-fpms/bin/fpms-failure-screen usr/sbin/fpms-failure-screen

@@ -14,6 +14,8 @@ WLANPI_MODEL_FILE = "/etc/wlanpi-model"
 
 WLANPI_IMAGE_FILE = "/etc/wlanpi-release"
 
+FPMS_CONF_FILE = "/etc/wlanpi-fpms.conf"
+
 env_util = EnvUtils()
 PLATFORM = env_util.get_platform(WLANPI_MODEL_FILE)
 DISPLAY_TYPE = env_util.get_display_type(PLATFORM)

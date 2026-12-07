@@ -46,6 +46,7 @@ from .modules.constants import (
     DISPLAY_MODE,
     DISPLAY_ORIENTATION_FLIPPED,
     DISPLAY_ORIENTATION_NORMAL,
+    FPMS_CONF_FILE,
     GPIO_CHIP,
     IMAGE_DIR,
     MODE_FILE,
@@ -66,8 +67,6 @@ from .modules.reg_domain import RegDomain
 from .modules.system import System
 from .modules.time_zone import TimeZone
 from .modules.utils import Utils, sd_notify_ready
-
-FPMS_CONF_FILE = "/etc/wlanpi-fpms.conf"
 
 g_vars: dict[str, Any] = {
     "display_orientation": DISPLAY_ORIENTATION_NORMAL,
