@@ -8,7 +8,7 @@ line-length = 88
 extend-exclude = ["build", ".pybuild", "debian", "*.egg-info"]
 
 [tool.ruff.lint]
-select = ["E", "W", "F", "I", "B", "BLE", "C4", "UP", "RUF"]
+select = ["E", "W", "F", "I", "B", "BLE", "C4", "UP", "RUF", "PGH003", "PGH004"]
 ignore = ["E501", "BLE001"]
 
 [tool.ruff.lint.isort]
