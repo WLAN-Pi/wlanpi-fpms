@@ -1,3 +1,11 @@
+wlanpi-fpms (1.4.29) unstable; urgency=medium
+
+  * Update pillow from 11.3.0 to 13.0.0 (#227) and qrcode from 7.4.2 to
+    8.2 (#228) in the packaged virtualenv, dropping the transitive pypng
+    and typing-extensions pins.
+
+ -- Josh Schmelzle <josh@joshschmelzle.com>  Mon, 14 Dec 2026 09:50:55 -0500
+
 wlanpi-fpms (1.4.28) unstable; urgency=medium
 
   * Add the fpms-failure-screen command, so a failure outside fpms, such
