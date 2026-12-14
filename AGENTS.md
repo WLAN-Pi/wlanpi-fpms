@@ -1,5 +1,7 @@
 # Guidance for coding agents
 
+Follow the org-wide agent guidance in [WLAN-Pi/developers](https://github.com/WLAN-Pi/developers/blob/main/agents/AGENTS.md).
+
 wlanpi-fpms is the front panel menu system for the WLAN Pi: the menu on the
 display, driven by the front panel buttons. The Python package is `fpms`;
 tests are in `tests`. The repo ships as a Debian package built with
