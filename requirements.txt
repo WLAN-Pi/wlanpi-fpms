@@ -44,7 +44,7 @@ spidev==3.6
     # via
     #   -r requirements.in
     #   luma-core
-textfsm==2.1.1
+textfsm==2.1.2
     # via -r requirements.in
 tzupdate==2.1.0
     # via -r requirements.in
